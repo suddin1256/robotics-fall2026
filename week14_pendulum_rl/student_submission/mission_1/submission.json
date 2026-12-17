@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "mission": "mission_1",
+  "timestamp": "2026-12-17T17:21:26",
+  "student": {
+    "name": "",
+    "student_id": "",
+    "section": ""
+  },
+  "algorithm": "Q-learning",
+  "observations": [
+    "cart_position",
+    "cart_velocity",
+    "pole_angle",
+    "pole_angular_velocity"
+  ],
+  "actions": [
+    -10.0,
+    10.0
+  ],
+  "reward_function": "1 x alive each step + 1 x cart position + 1 x pole angular velocity + 1 x pole angle + -8 x fell",
+  "settings": {
+    "episodes": 500,
+    "max_steps": 300,
+    "learning_rate": 0.2,
+    "gamma": 0.99,
+    "epsilon": 0.8,
+    "epsilon_min": 0.05,
+    "seed": 7,
+    "q_bins_per_feature": 8,
+    "pole_length": 0.5,
+    "ethical_exploration": false,
+    "animal_position": 0.0,
+    "animal_radius": 0.18
+  },
+  "metrics": {
+    "steps": 103,
+    "mean_abs_cart_fraction": 0.0116
+  },
+  "explanations": {
+    "reward": "To reward survival while penalizing excessive movement, leaning, and falling.",
+    "observation": "They allow the agent to understand the position and movement of both the cart and pole.",
+    "action": "The left and right forces allow the agent to correct the pole's balance.",
+    "policy_map": "The preferred push shows which direction the agent should move, while the state value indicates how rewarding that situation is expected to be."
+  },
+  "activity_gifs": []
+}

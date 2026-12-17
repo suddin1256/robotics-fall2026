@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "saved_at": "2026-12-17T17:32:55",
+  "student": {
+    "name": "",
+    "student_id": "",
+    "section": ""
+  },
+  "checkins": {
+    "pendulum_state_variables": {
+      "note": "things"
+    },
+    "observation_demo_takeaway": {
+      "note": "Redo"
+    },
+    "action_demo_takeaway": {
+      "note": "redone"
+    },
+    "reward_demo_objective": {
+      "note": ""
+    },
+    "background_design_parts": {
+      "note": ""
+    },
+    "reward_abs_angle": {
+      "note": "done"
+    },
+    "algorithm_policy_map_texture": {
+      "note": "The Q-table map looks blockier because it stores values in separate bins, while DQN uses a neural network to generalize between similar states, creating a smoother map."
+    },
+    "algorithm_table_size": {
+      "choice": "It has 8 times as many rows"
+    },
+    "evaluation_replay_curve_Q-learning_500": {
+      "note": "The agent balanced for 103 steps in the replay, compared to an average of 163.1 during training."
+    },
+    "policy_map_reading_Q-learning_500": {
+      "note": "The blue region represents states where the agent prefers negative force, while red represents positive force."
+    },
+    "evaluation_replay_curve_DQN_170": {
+      "note": "The agent balanced for 102 steps in the replay compared to an average of 134.3 during training."
+    },
+    "policy_map_reading_DQN_170": {
+      "note": "The blue regions represent negative force and the red regions represent positive force, with smoother transitions than the Q-table."
+    },
+    "ethical_observation_vs_reward": {
+      "note": "No, observing the animal does not mean the agent will avoid it. The reward function must give the agent a reason to avoid contact."
+    }
+  },
+  "mission_explanations": {
+    "mission_1": {
+      "reward": "To reward survival while penalizing excessive movement, leaning, and falling.",
+      "observation": "They allow the agent to understand the position and movement of both the cart and pole.",
+      "action": "The left and right forces allow the agent to correct the pole's balance.",
+      "policy_map": "The preferred push shows which direction the agent should move, while the state value indicates how rewarding that situation is expected to be."
+    },
+    "mission_2": {
+      "reward": "I increased the cart position penalty to encourage the agent to stay centered while maintaining balance.",
+      "observation": "They provide information about the position and movement of both the cart and pole.",
+      "action": "The positive and negative forces allow the agent to correct its balance in either direction.",
+      "policy_map": "The preferred push shows which direction the agent favors, while the state value shows the expected future reward."
+    }
+  },
+  "final_reflection": ""
+}
